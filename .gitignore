@@ -1,0 +1,63 @@
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários do Excel
+~$*.xlsx
+~$*.xls
+
+# Arquivos de cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Arquivos de log
+*.log
+
+# Arquivos de dados temporários
+resultados_analise_*.csv
+analise_enderecos_*.csv
+analise_enderecos_*.xlsx
+relatorio_*.txt
+
+# Arquivos de teste temporários
+testar_*.py
+verificar_*.py
+demonstrar_*.py
+
+# Arquivos de ambiente
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos de backup
+*.bak
+*.backup
